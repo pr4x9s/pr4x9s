@@ -5,11 +5,17 @@
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=pr4x9s&label=Profile%20Views&color=3510da&style=plastic" alt="pr4x9s" /> </p>
 
 # 💫 *About Me:*
-<!--🌱 I’m currently learning **MERN**<br>-->
-👨‍💻 All of my projects are available at *https://github.com/pr4x9s?tab=repositories*<br> [![Portfolio](https://img.shields.io/badge/Portfolio-prantikghosh.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://prantikghosh.vercel.app)
+🌱 I’m currently building [Mernix - The Ultimate Developer Video Streaming Hub](https://github.com/pr4x9s/mernix)<br>
+👨‍💻 All of my projects are available [here](https://github.com/pr4x9s?tab=repositories)
 
 ## 🌐 *Socials:*
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/pr4x9s) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/pr4x9s) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prantikghosh96/) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/pr4x9s)
+[![Website](https://img.shields.io/badge/prantikg.is--a.dev-000?style=flat-square&logo=google-chrome&logoColor=white)](https://prantikg.is-a.dev)
+[![Email](https://img.shields.io/badge/Email-000?style=flat-square&logo=gmail&logoColor=white)](mailto:prantik.wdev@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-000?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prantikghosh96)
+[![X](https://img.shields.io/badge/X-000?style=flat-square&logo=x&logoColor=white)](https://x.com/pr4x9s)
+[![Instagram](https://img.shields.io/badge/Instagram-000?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/pr4x9s)
+[![Facebook](https://img.shields.io/badge/Facebook-000?style=flat-square&logo=facebook&logoColor=white)](https://facebook.com/pr4x9s)
+<!-- [![Email](https://img.shields.io/badge/Email-000?style=flat-square&logo=gmail&logoColor=white)](mailto:mail@prantikg.is-a.dev) -->
 
 <!-- ## *Recently added DOM Mini-Projects:*
 - 👨‍💻 Random RGB Color Generator [`https://pr4x9s.github.io/random-rgb-color-generator/`](https://pr4x9s.github.io/random-rgb-color-generator/)
@@ -47,7 +53,7 @@
 
 - [![My Skills](https://skillicons.dev/icons?i=git,github,gitlab,markdown,npm,pnpm,nodejs,bun,express,postman)](https://skillicons.dev)
 
-- [![My Skills](https://skillicons.dev/icons?i=netlify,vercel,firebase,appwrite,mongodb)](https://skillicons.dev) ![GithubPages](https://img.shields.io/badge/github%20pages-121013?style=for-the-badge&logo=github&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white)
+- [![My Skills](https://skillicons.dev/icons?i=netlify,vercel,firebase,appwrite,mongodb,cloudflare)](https://skillicons.dev) ![GithubPages](https://img.shields.io/badge/github%20pages-121013?style=for-the-badge&logo=github&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white)
 
 - [![My Skills](https://skillicons.dev/icons?i=tailwind,bootstrap)](https://skillicons.dev) ![DaisyUI](https://img.shields.io/badge/daisyui-5A0EF8?style=for-the-badge&logo=daisyui&logoColor=white)
 
